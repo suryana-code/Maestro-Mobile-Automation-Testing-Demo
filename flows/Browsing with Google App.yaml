@@ -1,0 +1,14 @@
+appId: com.google.android.googlequicksearchbox
+---
+- launchApp:
+    clearState: true
+- assertVisible: "Google logo"
+- tapOn: "Search"
+# - assertWithAI:
+#     assertion: "googleapp_topbar_container"
+- extendedWaitUntil:
+    visible: "Search…"
+    timeout: 5000
+- tapOn: "Search…"
+- inputText: "Majoo Indonesia"
+

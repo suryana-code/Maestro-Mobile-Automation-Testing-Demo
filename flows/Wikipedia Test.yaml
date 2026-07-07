@@ -1,0 +1,17 @@
+appId: org.wikipedia
+---
+- launchApp:
+    clearState: true
+- tapOn: "Forward"
+- tapOn: "Forward"
+- tapOn: "Forward"
+- tapOn: "Skip"
+- tapOn:
+    id: "navigation_bar_item_content_container"
+    index: 2
+- tapOn:
+    text: "Search Wikipedia"
+    index: 1
+- inputText: "Indonesia"
+- assertVisible: "Country in Southeast Asia and Oceania"
+- tapOn: "Country in Southeast Asia and Oceania"
